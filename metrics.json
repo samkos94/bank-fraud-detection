@@ -1,0 +1,1 @@
+{"auc": 0.665460295352574, "precision": 0.006514051740181181, "recall": 0.46052631578341413, "f1": 0.012846393806220284, "tp": 35, "fp": 5338, "fn": 41, "total_train": 210000, "total_fraud_train": 315, "fraud_rate_train": 0.0015, "total_eval": 90000, "predicted_fraud_eval": 13668}
